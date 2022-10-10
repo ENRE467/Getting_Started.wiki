@@ -1,0 +1,23 @@
+- Docker works by making use of something called containers and images. To know more about this, refer [this page](https://www.docker.com/resources/what-container/). 
+- If `git` is not installed in your system, run this command to install it:
+```console
+sudo apt-get install git
+```
+- This repository contains a dockerfile named `melodic_dockerfile.Dockerfile` in the `docker` directory. Run the following command to download the repository to your system:
+```console
+git clone https://github.com/ENRE467/Getting_Started.git
+```
+- Navigate to docker folder which is inside Getting_Started folder. Use `cd` to navigate inside the docker folder:
+```console
+cd Getting_Started/docker
+```
+- To build an image from the given dockerfile, run this command:
+```console
+DOCKER_BUILDKIT=1 docker build -t ur3e_image -f melodic_dockerfile.Dockerfile .
+```
+| Name, Shorthand   | Description                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------- |
+| `DOCKER_BUILDKIT=1` | Improvement in performance, storage management, feature functionality, and security |
+| `--tag`, `-t`     | Name and optionally a tag in the 'name:tag' format                                  |
+| `--file`, `-f`    | Name of the Dockerfile (Default is 'PATH/Dockerfile')                               |
+| `.`               | `PATH` is the current directory                                                     |
