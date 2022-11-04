@@ -13,7 +13,7 @@ cd Getting_Started/docker
 ```
 - To build an image from the given dockerfile, run this command:
 ```console
-DOCKER_BUILDKIT=1 docker build -t ur3e_image -f melodic_dockerfile.Dockerfile .
+DOCKER_BUILDKIT=1 docker build --build-arg USER=$USER --build-arg UID=$(id -u) --build-arg GID=$(id -g) --build-arg PW=user@123 -t ur3e_image -f melodic_dockerfile.Dockerfile .
 ```
 | Name, Shorthand   | Description                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------- |
