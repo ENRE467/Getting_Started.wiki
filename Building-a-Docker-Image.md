@@ -1,4 +1,6 @@
 - Docker works by making use of something called containers and images. To know more about this, refer [this page](https://www.docker.com/resources/what-container/). 
+- Create your own folder on the lab machine so you can save your work. Also, just to be sure, upload your work to your personal Github account before you leave the lab.
+- Open a terminal window by pressing `Ctrl + Alt + T`. In the terminal window, navigate to your folder using cd command.
 - If `git` is not installed in your system, run this command to install it:
 ```console
 sudo apt-get install git
