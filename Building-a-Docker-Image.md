@@ -5,7 +5,7 @@
 ```console
 sudo apt-get install git
 ```
-- This repository contains a dockerfile named `melodic_dockerfile.Dockerfile` in the `docker` directory. Run the following command to download the repository to your system:
+- This repository contains a dockerfile named `noetic_dockerfile.Dockerfile` in the `docker` directory. Run the following command to download the repository to your system:
 ```console
 git clone https://github.com/ENRE467/Getting_Started.git
 ```
@@ -15,7 +15,13 @@ cd Getting_Started/docker
 ```
 - To build an image from the given dockerfile, run this command:
 ```console
-DOCKER_BUILDKIT=1 docker build --build-arg USER=$USER --build-arg UID=$(id -u) --build-arg GID=$(id -g) --build-arg PW=user@123 -t ur3e_image -f melodic_dockerfile.Dockerfile .
+DOCKER_BUILDKIT=1 docker build --build-arg USER=$USER \
+             --build-arg UID=$(id -u) \
+             --build-arg GID=$(id -g) \
+             --build-arg PW=docker \
+             -t ur3e_image \
+             -f noetic_dockerfile.Dockerfile\
+             .
 ```
 | Name, Shorthand   | Description                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------- |
